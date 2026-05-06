@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人简历 - 全栈开发与AI应用</title>
+    <style>
+        :root {
+            --primary-color: #1e88e5; /* 蓝色强调色 */
+            --secondary-color: #0277bd;
+            --text-dark: #333;
+            --text-light: #666;
+            --bg-light: #f9f9f9;
+            --border-color: #ddd;
+            --success-color: #4caf50; /* 绿色用于技能标签 */
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: #fafafa;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 3px solid var(--primary-color);
+            padding-bottom: 10px;
+            margin-bottom: 5px;
+            text-align: center;
+        }
+        h2 {
+            color: var(--primary-color);
+            border-left: 5px solid var(--primary-color);
+            padding-left: 15px;
+            margin: 30px 0 15px 0;
+            background-color: #eef;
+            padding: 10px;
+            border-radius: 0 5px 5px 0;
+        }
+        h3 {
+            color: #2c3e50;
+            margin-top: 20px;
+        }
+        .subtitle {
+            color: var(--text-light);
+            font-weight: normal;
+            margin-top: 5px;
+            font-size: 0.95em;
+        }
+        .section {
+            margin-bottom: 25px;
+        }
+        .basic-info {
+            text-align: center;
+            margin-bottom: 30px;
+            color: var(--text-light);
+            font-size: 0.95em;
+        }
+        .tag {
+            display: inline-block;
+            background-color: #e0f7fa;
+            color: var(--secondary-color);
+            padding: 2px 10px;
+            border-radius: 12px;
+            font-size: 0.9em;
+            margin: 5px 5px 5px 0;
+            border: 1px solid var(--border-color);
+        }
+        .skills-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 10px;
+        }
+        .skills-table th {
+            background-color: #e3f2fd;
+            color: var(--secondary-color);
+            padding: 10px;
+            text-align: left;
+            border: 1px solid var(--border-color);
+        }
+        .skills-table td {
+            padding: 8px;
+            border: 1px solid var(--border-color);
+            vertical-align: top;
+        }
+        .project {
+            background: #fff;
+            padding: 15px;
+            border-left: 4px solid var(--primary-color);
+            margin-bottom: 15px;
+            border-radius: 0 4px 4px 0;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+        .project-title {
+            margin-bottom: 5px;
+        }
+        .tech-stack {
+            color: var(--text-light);
+            font-style: italic;
+            font-size: 0.9em;
+            margin-bottom: 10px;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 5px;
+        }
+        .highlight {
+            color: #d32f2f;
+            font-weight: bold;
+        }
+        .footer-links {
+            margin-top: 20px;
+            text-align: center;
+            font-size: 0.95em;
+        }
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+            }
+            .skills-table {
+                font-size: 0.9em;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>个人简历</h1>
+
+    <div class="basic-info">
+        <strong>haoxxy</strong> | 求职意向：全栈开发工程师 / AI应用开发工程师 / 前端开发工程师
+        <br>
+        📞 13912345678 | ✉️ haoxxy@outlook.com
+    </div>
+
+    <!-- 求职意向与标签 -->
+    <div class="section">
+        <h2>🎯 核心标签</h2>
+        <span class="tag">全栈开发</span>
+        <span class="tag">AI工程化 (LangChain/RAG)</span>
+        <span class="tag">数据可视化 (ECharts/D3/Three.js)</span>
+        <span class="tag">鸿蒙开发 (OpenHarmony)</span>
+        <span class="tag">Spring Boot</span>
+        <span class="tag">Vue3/TypeScript</span>
+    </div>
+
+    <!-- 教育背景 -->
+    <div class="section">
+        <h2>🎓 教育背景</h2>
+        <h3>大连东软信息学院 - 计算机科学与技术 | 本科 (2021.09 - 2025.06)</h3>
+        <p><strong>GPA：</strong>3.6/4.0 (专业排名前15%)</p>
+        <p><strong>荣誉奖项：</strong>校级二等奖学金 (2022-2023)、三等奖学金 (2023-2024)、优秀学生干部、创新创业先进个人</p>
+        <p><strong>核心课程：</strong>数据结构、Java/Python/C语言、数据库、计算机网络、OpenHarmony开发、Web架构</p>
+    </div>
+
+    <!-- 专业技能 -->
+    <div class="section">
+        <h2>🛠️ 专业技能</h2>
+        <table class="skills-table">
+            <thead>
+                <tr>
+                    <th style="width: 20%;">分类</th>
+                    <th>技术栈</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>前端 & 可视化</strong></td>
+                    <td>
+                        <span class="tag">Vue3/React</span>
+                        <span class="tag">TypeScript</span>
+                        <span class="tag">ECharts</span>
+                        <span class="tag">DataV</span>
+                        <span class="tag">G6/D3.js</span>
+                        <span class="tag">Three.js</span>
+                        <span class="tag">Uniapp</span>
+                        <span class="tag">Nuxt</span>
+                    </td>
+                </tr>
+                <tr>
+                    <td><strong>AI & 知识库</strong></td>
+                    <td>
+                        <span class="tag">LangChain</span>
+                        <span class="tag">RAG</span>
+                        <span class="tag">AI工具链</span>
+                        <span class="tag">Prompt Engineering</span>
+                    </td>
+                </tr>
+                <tr>
+                    <td><strong>后端 & 数据库</strong></td>
+                    <td>
+                        <span class="tag">Spring Boot</span>
+                        <span class="tag">MyBatis</span>
+                        <span class="tag">Koa2/Express</span>
+                        <span class="tag">MySQL</span>
+                        <span class="tag">Redis</span>
+                    </td>
+                </tr>
+                <tr>
+                    <td><strong>移动端 & 工具</strong></td>
+                    <td>
+                        <span class="tag">OpenHarmony</span>
+                        <span class="tag">ArkTS</span>
+                        <span class="tag">Git/Docker</span>
+                        <span class="tag">json-server (Mock)</span>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- 项目经历 -->
+    <div class="section">
+        <h2>🚀 项目经历</h2>
+
+        <!-- 项目 1 -->
+        <div class="project">
+            <h3 class="project-title">智能知识库问答助手 (AI + 全栈)</h3>
+            <div class="tech-stack">技术栈：LangChain + Koa2 + MySQL + Redis + Vue3 + G6/Three.js</div>
+            <ul>
+                <li><strong>AI核心：</strong>基于 <span class="highlight">LangChain</span> 搭建 RAG 知识库，实现文档切片与向量检索，集成大模型进行问答。</li>
+                <li><strong>可视化亮点：</strong>利用 <span class="highlight">G6</span> 绘制知识图谱，结合 <span class="highlight">Three.js</span> 构建 3D 节点关系图，直观展示文档关联。</li>
+                <li><strong>工程化：</strong>后端 Koa2 提供 API，Redis 缓存高频问答；使用 json-server 模拟早期 API 原型。</li>
+            </ul>
+        </div>
+
+        <!-- 项目 2 -->
+        <div class="project">
+            <h3 class="project-title">智慧校园数据大屏系统 (全栈 + 可视化)</h3>
+            <div class="tech-stack">技术栈：Spring Boot + MyBatis-Plus + MySQL + Redis + Vue3 + ECharts/DataV</div>
+            <ul>
+                <li><strong>数据可视化：</strong>集成 <span class="highlight">ECharts</span> (实时人流量)、<span class="highlight">DataV</span> (数字翻牌器)、<span class="highlight">D3.js</span> (自定义关系网络图)。</li>
+                <li><strong>性能优化：</strong>后端使用 Redis 缓存热点数据，MySQL Workbench 进行数据库设计。</li>
+            </ul>
+        </div>
+
+        <!-- 项目 3 -->
+        <div class="project">
+            <h3 class="project-title">OpenHarmony 智能备忘录 (鸿蒙)</h3>
+            <div class="tech-stack">技术栈：OpenHarmony + ArkTS + Canvas</div>
+            <ul>
+                <li><strong>原生开发：</strong>使用 ArkTS 声明式开发范式构建鸿蒙原生应用，支持增删改查及定时提醒。</li>
+                <li><strong>交互创新：</strong>集成 Canvas 实现手写涂鸦功能，用户可为笔记添加手绘示意图。</li>
+                <li><strong>成果：</strong>获得课程优秀设计奖。</li>
+            </ul>
+        </div>
+
+        <!-- 项目 4 -->
+        <div class="project">
+            <h3 class="project-title">京东电商网站仿制 + 小程序版</h3>
+            <div class="tech-stack">技术栈：Vue3 + TypeScript + Uniapp + Nuxt + Canvas/SVG</div>
+            <ul>
+                <li><strong>跨端开发：</strong>使用 Uniapp 开发微信小程序，复用核心代码，实现 PC/移动端多端适配。</li>
+                <li><strong>可视化组件：</strong>利用 Canvas 绘制商品热度雷达图，SVG 实现优惠券进度条动画。</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <!-- 综合素质 -->
+    <div class="section">
+        <h2>🌟 综合素质</h2>
+        <ul>
+            <li><strong>极强的学习能力：</strong>能够快速上手 LangChain、知识库等前沿技术，日常通过 AI 工具辅助开发。</li>
+            <li><strong>团队协作：</strong>曾任班级学习委员，组织编程小组，提升班级专业通过率至 98%；SOVO 创业中心成员。</li>
+            <li><strong>开源精神：</strong>GitHub 维护 "AI-tools" 仓库，收录 LangChain 代码片段及配置模板。</li>
+        </ul>
+    </div>
+
+    <!-- 作品链接 -->
+    <div class="footer-links">
+        <p><strong>GitHub：</strong>github.com/xxx (包含知识库问答、校园大屏、电商小程序等源码)</p>
+        <p><strong>作品演示：</strong>鸿蒙备忘录演示视频 / 数据大屏在线 Demo</p>
+    </div>
+
+</div>
+
+</body>
+</html>
